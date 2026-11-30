@@ -1,0 +1,6 @@
+interface:
+  display_name: "Recreate Local Setup"
+  short_description: "Rebuild your agent setup on a new laptop"
+  default_prompt: "Use $recreate-local-setup to recreate my shared brain, local coding worker and usage dashboard on this laptop."
+policy:
+  allow_implicit_invocation: true

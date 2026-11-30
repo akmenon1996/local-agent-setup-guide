@@ -1,0 +1,1 @@
+model,artifact_revision,runtime_version,task_id,run,context_tokens,output_budget,cold_or_warm,input_tokens,output_tokens,wall_seconds,memory_measurement,independent_tests,review_outcome,guide_repair_effort,notes

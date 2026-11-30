@@ -33,7 +33,9 @@ Then follow these in order:
 2. [Connect agents and install routing guidance](docs/agents.md).
 3. [Use the shared memory workflow](docs/memory.md).
 4. [Set up usage tracking and hourly refresh](docs/usage.md).
-5. [Diagnose common problems](docs/troubleshooting.md).
+5. [Review better models regularly](docs/model-maintenance.md).
+6. [Recreate this setup on another laptop](skills/recreate-local-setup/SKILL.md).
+7. [Diagnose common problems](docs/troubleshooting.md).
 
 ```sh
 ./local-code --ensure --label 'Interval helper' < examples/coding-task.txt
@@ -72,5 +74,7 @@ node tests/test_aggregate.mjs
 ```
 
 Tests use temporary directories and synthetic usage records, not your real chats or local model. See [validation scope](docs/validation.md) for what this establishes.
+
+To migrate later, install `skills/recreate-local-setup` in your agent’s documented skills directory and invoke `$recreate-local-setup`. The repository remains separate from your private memory backups.
 
 [Official sources and example provenance](docs/sources.md) · [Contribution guidelines](CONTRIBUTING.md)

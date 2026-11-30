@@ -34,3 +34,7 @@ Local usage is recorded automatically for helper calls across working directorie
 The dashboard is at `http://127.0.0.1:8768`. `python3 BRAIN/bin/usage.py refresh` rebuilds its snapshot without calling any model. Any scheduler you explicitly install and live refresh must not load the coding model or perform research. Model-loading and failed calls are not successful delegations. Historical setup evaluations are labeled separately.
 
 Use observed accepted/revised/rejected outcomes to adjust task scope. Keep routing changes evidence-based: do not rewrite this skill hourly or generalize one failure into a universal rule. Record a durable finding and propose a narrow change when repeated results justify it. Save project decisions and handoffs in the second brain as usual.
+
+## Periodic model review
+
+Follow BRAIN/docs/model-maintenance.md for weekly research and evidence before switching. Hourly telemetry never performs model research. A new release is a candidate; require a fair independent comparison, practical hardware fit and a rollback plan before promotion. For a new laptop or reset, use recreate-local-setup and reassess hardware.
