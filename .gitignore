@@ -1,0 +1,14 @@
+# Personal state never belongs in this guide repository.
+/vault/
+/.state/
+/backups/
+/data.json
+/usage-dashboard/data.json
+/generated/
+*.sqlite3*
+*.log
+__pycache__/
+*.pyc
+.env
+.env.*
+.DS_Store
