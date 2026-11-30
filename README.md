@@ -14,6 +14,15 @@ Extracted from a working Apple Silicon laptop setup. The scripts are deliberatel
 | Model Desk | Local dashboard for cloud activity, local calls, and review outcomes |
 | Setup recipes | Model loading, agent integration, hourly refresh and troubleshooting |
 
+## Move to another laptop
+
+```sh
+git clone https://github.com/akmenon1996/local-agent-setup-guide.git
+cd local-agent-setup-guide
+```
+
+Public access needs no sign-in; restricted access uses your existing GitHub login. Install `skills/recreate-local-setup` using your agent's documented skills mechanism and ask: **“Use $recreate-local-setup to rebuild my setup on this laptop.”** It inspects the destination hardware, follows this guide, restores private memory separately, validates the worker/dashboard and checks existing schedules. It cannot restore personal memory from this repository: bring your own verified vault backup.
+
 ## Start here
 
 Requires macOS or Linux, Python 3.10+, and Git. The MLX example and background-service recipe target Apple Silicon macOS. Windows is not supported by these scripts (`fcntl` is used). Node 18+ is only needed for the JavaScript test.
