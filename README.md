@@ -1,5 +1,7 @@
 # Local Agent Setup Guide
 
+[Browse the wiki](https://github.com/akmenon1996/local-agent-setup-guide/wiki) for setup, laptop migration and model-review navigation.
+
 A practical starter kit for a shared work memory, a local coding worker supervised by a stronger model, and a dashboard that measures their usage.
 
 Extracted from a working Apple Silicon laptop setup. The scripts are deliberately small, inspectable, and use Python's standard library. Your memory stays in Markdown; the search index can be rebuilt. The worker proposes code; a separate guide reviews and tests it.
