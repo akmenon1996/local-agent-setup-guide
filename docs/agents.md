@@ -25,6 +25,8 @@ The skill lives in `skills/local-coding-router`. Set BRAIN in the skill or your 
 
 For another skills-capable client, install the same folder using that client's documented mechanism. This repo does not silently modify global configuration or replace existing skills.
 
+For bounded writing, summaries, extraction and small reasoning, install the companion `skills/local-work-router` folder and see [Local workflows](local-workflows.md). All modes share instrumentation and guide review.
+
 ## Division of responsibility
 
 | Local worker | Guide |

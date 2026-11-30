@@ -44,9 +44,10 @@ Then follow these in order:
 2. [Connect agents and install routing guidance](docs/agents.md).
 3. [Use the shared memory workflow](docs/memory.md).
 4. [Set up usage tracking and hourly refresh](docs/usage.md).
-5. [Review better models regularly](docs/model-maintenance.md).
-6. [Recreate this setup on another laptop](skills/recreate-local-setup/SKILL.md).
-7. [Diagnose common problems](docs/troubleshooting.md).
+5. [Use local writing and small reasoning](docs/local-workflows.md).
+6. [Review better models regularly](docs/model-maintenance.md).
+7. [Recreate this setup on another laptop](skills/recreate-local-setup/SKILL.md).
+8. [Diagnose common problems](docs/troubleshooting.md).
 
 ```sh
 ./local-code --ensure --label 'Interval helper' < examples/coding-task.txt

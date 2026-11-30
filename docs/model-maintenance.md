@@ -1,6 +1,6 @@
 # Review local models regularly
 
-Check weekly for credible improvements; benchmark only when there is a plausible challenger. Repeat the hardware-fit review after changing laptops or encountering repeated local failures. Newer and higher benchmark scores do not automatically mean better accepted work on your machine.
+Check weekly for credible model improvements and useful local workflow techniques. Benchmark replacement models only when there is a plausible challenger; bounded baseline workflow trials are described in [Local workflows](local-workflows.md). Repeat the hardware-fit review after changing laptops or encountering repeated local failures. Newer and higher benchmark scores do not automatically mean better accepted work on your machine.
 
 ## Weekly research
 
